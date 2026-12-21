@@ -76,6 +76,38 @@ Changelog
 
 .. BEGIN_FINRA_DOCUMENTATION_CHANGES
 
+.. _finra_docs_2026_12:
+
+December 2026
+-------------
+
+December 21, 2026
+~~~~~~~~~~~~~~~~~
+
+* **HIGH — Section added**
+
+  - Path: Query API > Registration > Filing History
+* **HIGH — Link added**
+
+  - Path: Query API > Registration > Firm Disclosures
+  - Text: Schema
+  - URL: https://api.finra.org/metadata/group/firm/name/firmDisclosures
+* **HIGH — Link added**
+
+  - Path: Query API > Registration > Firm Profile
+  - Text: Schema
+  - URL: https://api.finra.org/metadata/group/firm/name/firmProfile
+* **HIGH — Link added**
+
+  - Path: Query API > Registration > Firm Registration Status History
+  - Text: Schema
+  - URL: https://api.finra.org/metadata/group/firm/name/firmRegistrationStatusHistory
+* **HIGH — Link added**
+
+  - Path: Query API > Registration > Firm Registrations
+  - Text: Schema
+  - URL: https://api.finra.org/metadata/group/firm/name/firmRegistrations
+
 .. _finra_docs_2026_11:
 
 November 2026
