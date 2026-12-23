@@ -12,3 +12,4 @@ setup(
     packages=find_packages(include=['finra']),
     package_dir={'finra': 'finra'}
     )
+
