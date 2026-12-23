@@ -10,5 +10,5 @@ from setuptools import find_packages, setup
 setup(
     name='finra',
     packages=find_packages(include=['finra']),
-    package_dir={'finra': 'finra'},
+    package_dir={'finra': 'finra'}
     )
