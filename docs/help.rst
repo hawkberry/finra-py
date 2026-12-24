@@ -141,6 +141,8 @@ This section includes issues and inconsistencies for Query API production datase
    - :py:meth:`BaseClient.get_securitized_products_trading_activity() <finra.base_client.BaseClient.get_securitized_products_trading_activity>`
    - :py:meth:`BaseClient.get_weekly_cmbs_pricing() <finra.base_client.BaseClient.get_weekly_cmbs_pricing>`
    
+#. **Version 1** of the :py:meth:`BaseClient.get_registered_individual_search() <finra.base_client.BaseClient.get_registered_individual_search>` dataset has been **Retired**. However, the endpoint has not been updated to default to **Version 2** when no version header is provided, and therefore returns a ``400`` status code if no version header is provided (i.e. if ``version=None`` is given to :py:meth:`BaseClient.get_registered_individual_search() <finra.base_client.BaseClient.get_registered_individual_search>` as keyword argument).
+
 --------------
 Query Mock API
 --------------

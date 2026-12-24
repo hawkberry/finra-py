@@ -1734,6 +1734,7 @@ This section includes issues and inconsistencies for Query API production datase
    - [`BaseClient.get_securitized_products_errata()`](https://finra.hawkberry.com/en/latest/reference.html#finra.base_client.BaseClient.get_securitized_products_errata)
    - [`BaseClient.get_securitized_products_trading_activity()`](https://finra.hawkberry.com/en/latest/reference.html#finra.base_client.BaseClient.get_securitized_products_trading_activity)
    - [`BaseClient.get_weekly_cmbs_pricing()`](https://finra.hawkberry.com/en/latest/reference.html#finra.base_client.BaseClient.get_weekly_cmbs_pricing)
+5. **Version 1** of the [`BaseClient.get_registered_individual_search()`](https://finra.hawkberry.com/en/latest/reference.html#finra.base_client.BaseClient.get_registered_individual_search) dataset has been **Retired**. However, the endpoint has not been updated to default to **Version 2** when no version header is provided, and therefore returns a `400` status code if no version header is provided (i.e. if `version=None` is given to [`BaseClient.get_registered_individual_search()`](https://finra.hawkberry.com/en/latest/reference.html#finra.base_client.BaseClient.get_registered_individual_search) as keyword argument).
 
 ### Query Mock API
 
